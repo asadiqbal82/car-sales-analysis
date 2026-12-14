@@ -3,8 +3,14 @@
 A small Python project where I look at car sales data and answer simple questions with pandas.
 
 ## Data
-Car sales from Kaggle:
+Dataset: "Car sales" on Kaggle, by GaganBhatia
 https://www.kaggle.com/datasets/gagandeep16/car-sales
+
+File: `Car_sales.csv`. It is also in this repository, so you can download it from here.
+
+Credit: The dataset was shared on Kaggle by GaganBhatia. The Kaggle page says the data was taken from Analytixlabs.
+
+License: The data is under the CC0 Public Domain license. My code is under Apache 2.0.
 
 I used the file `Car_sales.csv` (CC0 Public Domain). It is also in this repository.
 
