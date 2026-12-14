@@ -12,7 +12,6 @@ Credit: The dataset was shared on Kaggle by GaganBhatia. The Kaggle page says th
 
 License: The data is under the CC0 Public Domain license. My code is under Apache 2.0.
 
-I used the file `Car_sales.csv` (CC0 Public Domain). It is also in this repository.
 
 ## Questions I answered
 1. How many car models and companies are there?
